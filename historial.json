@@ -1,0 +1,23 @@
+[
+  {
+    "origen": "COP",
+    "destino": "USD",
+    "cantidad": 100000.0,
+    "resultado": 26.413,
+    "fecha": "09/03/2026 14:19"
+  },
+  {
+    "origen": "USD",
+    "destino": "COP",
+    "cantidad": 50.0,
+    "resultado": 189299.42,
+    "fecha": "09/03/2026 14:20"
+  },
+  {
+    "origen": "COP",
+    "destino": "EUR",
+    "cantidad": 120000.0,
+    "resultado": 27.3696,
+    "fecha": "09/03/2026 14:20"
+  }
+]
